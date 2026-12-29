@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design. Think. Solve. Develop.</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page">
+
+    <section class="top">
+      <header class="intro">
+        <h1>Design. Think.<br>Solve. Develop.</h1>
+        <p class="lead">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          Cursus imperdiet sed id elementum. Quam vel aliquam sit vulputate.
+        </p>
+        <button class="btn" type="button">Get started</button>
+      </header>
+
+      <div class="features">
+        <img class="col-img" src="images/image.png" alt="168, 425+, 316">
+        <img class="col-img" src="images/image (1).png" alt="Title 1, Title 2, Title 3">
+      </div>
+    </section>
+
+    <section class="gallery" aria-label="Gallery">
+      <article class="card">
+        <img class="card-img" src="images/image (2).png" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit.">
+      </article>
+
+      <article class="card">
+        <img class="card-img" src="images/image (3).png" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit.">
+      </article>
+
+      <article class="card">
+        <img class="card-img" src="images/image (4).png" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit.">
+      </article>
+
+      <article class="card">
+        <img class="card-img" src="images/image (5).png" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit.">
+      </article>
+    </section>
+
+  </main>
+</body>
+</html>
+
